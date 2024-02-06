@@ -9,6 +9,13 @@ Write a text
 | Col1 text | Col2 text | Col3 text 3|
 
 ## Heading 2
+
+<div align=”left”>
+<a href=http://www.youtube.com/watch?v=Z-vZuBXoCmk>
+	<img src=http://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg”style=”width:100%;”>
+</a>
+</div>
+
 ### Wiki-Page
 
 Welcome to the MonishaPulijala wiki!
