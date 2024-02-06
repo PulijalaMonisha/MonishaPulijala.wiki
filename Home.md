@@ -1,5 +1,5 @@
 # Table of Contents
-1.	[ My Topic Title](# Heading 1)
+1.	[ My Topic Title](#heading-1)
 2.	[MY topic subtitle](#my-topic-subtitle)
 
 # Heading 1
@@ -9,7 +9,7 @@ Write a text
 | Col1 text | Col2 text | Col3 text 3|
 
 ## Heading 2
-### Heading 3
+### Wiki-Page
 
 Welcome to the MonishaPulijala wiki!
 
